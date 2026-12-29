@@ -74,7 +74,7 @@ flowchart LR
 | [`paper_plane_x_backend/`](paper_plane_x_backend/README.md)   | FastAPI 后端、任务处理、数据库与 API |
 | [`paper_plane_x_frontend/`](paper_plane_x_frontend/README.md) | Vue 3 Web 控制台                     |
 | [`paper_plane_x_cli/`](paper_plane_x_cli/README.zh.md)        | `ppx` HTTP CLI 与 Agent Skills       |
-| [`paper_plane_x_zotero/`](paper_plane_x_zotero/README.md)     | Zotero 7–10 插件                     |
+| [`paper_plane_x_zotero/`](paper_plane_x_zotero/README.md)     | Zotero 7–11 插件                     |
 
 ## 面向用户：安装与运行
 
@@ -282,7 +282,7 @@ just build-console
 
 ## 版本与发布
 
-当前版本：0.2.4；变更详见 [0.2.4 发布说明](RELEASE_NOTES_0.2.4.md)。
+当前发布版本：[0.3.1](RELEASE_NOTES.md#031--zotero-11)。本次更新修复了 Zotero 11 的右键菜单兼容性问题。
 
 Paper Plane X 使用语义化版本号。根目录 `VERSION` 是单一事实来源：
 
